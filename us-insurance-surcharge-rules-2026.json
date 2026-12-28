@@ -1,0 +1,1004 @@
+{
+  "name": "ClaimOrPay 2026 U.S. Insurance Surcharge & Statutory Thresholds Dataset",
+  "version": "2026.12",
+  "updatedAt": "2026-12-25",
+  "sourceUrl": "https://claimorpay.com/",
+  "license": "CC-BY-4.0 (Attribution required: ClaimOrPay — https://claimorpay.com/)",
+  "carrierCount": 10,
+  "stateCount": 50,
+  "carriers": [
+    {
+      "id": "state-farm",
+      "name": "State Farm",
+      "slug": "state-farm",
+      "autoSurchargePct": {
+        "low": 0.25,
+        "typical": 0.46,
+        "high": 0.6
+      },
+      "homeSurchargePct": {
+        "low": 0.12,
+        "typical": 0.2,
+        "high": 0.3
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "earned",
+        "summary": "Earned after 9+ consecutive accident-free years with State Farm (varies by state; not in CA)."
+      },
+      "clueStrictness": "strict",
+      "claimFreeDiscountLossPct": 0.08,
+      "underwritingNotes": {
+        "autoHighlight": "State Farm tends to sit near the middle-lower end of major carrier auto surcharges (~46% typical), but losing the Accident-Free Discount can add another 8%–10% on top of tier re-rating.",
+        "homeClueHighlight": "State Farm has tightened homeowners underwriting aggressively since 2023. Two non-weather water or fire claims within 5 years frequently trigger non-renewal at policy anniversary.",
+        "forgivenessCaveat": "State Farm does not sell Day-1 paid accident forgiveness. You must earn 9 consecutive years accident-free with State Farm, and the program is prohibited in California under Prop 103.",
+        "switchingAdvice": "Even if State Farm forgives your first at-fault accident, the incident still appears on your CLUE report if you shop other insurers within 3–5 years."
+      }
+    },
+    {
+      "id": "geico",
+      "name": "GEICO",
+      "slug": "geico",
+      "autoSurchargePct": {
+        "low": 0.35,
+        "typical": 0.52,
+        "high": 0.78
+      },
+      "homeSurchargePct": {
+        "low": 0.1,
+        "typical": 0.18,
+        "high": 0.28
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "both",
+        "summary": "Earned after 5 years clean driving or purchased as upgrade (excluded in CA, CT, MA)."
+      },
+      "clueStrictness": "moderate",
+      "claimFreeDiscountLossPct": 0.08,
+      "underwritingNotes": {
+        "autoHighlight": "GEICO auto surcharges show wide dispersion (35%–78%), depending heavily on whether you drop out of their preferred Good Driver tier into a standard risk tier.",
+        "homeClueHighlight": "GEICO brokers most homeowners policies through third-party partner underwriters (such as Travelers, Homesite, or Chubb), meaning CLUE strictness depends on the underlying carrier on your declarations page.",
+        "forgivenessCaveat": "Earned forgiveness requires 5 consecutive accident-free years with GEICO. Paid Accident Forgiveness cannot be purchased retroactively after a crash and is unavailable in CA, CT, and MA.",
+        "switchingAdvice": "Check your declarations page for the \"Good Driver\" or \"Five-Year Good Driver\" discount — losing that discount often costs more over 3 years than a minor bumper repair."
+      }
+    },
+    {
+      "id": "progressive",
+      "name": "Progressive",
+      "slug": "progressive",
+      "autoSurchargePct": {
+        "low": 0.32,
+        "typical": 0.48,
+        "high": 0.62
+      },
+      "homeSurchargePct": {
+        "low": 0.12,
+        "typical": 0.22,
+        "high": 0.32
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "both",
+        "summary": "Small Accident Forgiveness (claims <= $500) included in most states; Large Forgiveness after 5 yrs.",
+        "smallClaimThresholdUsd": 500
+      },
+      "clueStrictness": "strict",
+      "claimFreeDiscountLossPct": 0.07,
+      "underwritingNotes": {
+        "autoHighlight": "Progressive automatically includes Small Accident Forgiveness (payouts ≤ $500) in most states outside CA. Above $500, surcharges typically average ~48% over a 3-year chargeable window.",
+        "homeClueHighlight": "Progressive Home (ASI / American Strategic Insurance) applies strict CLUE loss-history scoring in wind/hail and coastal states. Multiple water or roof claims within 36–60 months carry high non-renewal odds.",
+        "forgivenessCaveat": "Small Accident Forgiveness applies to payouts of $500 or less — once a body shop supplement pushes the insurer payout to $501, full surcharge rating can apply unless you hold Large Accident Forgiveness.",
+        "switchingAdvice": "Progressive evaluates claims on a 3-year chargeable window for most states, though CLUE displays the claim to competing carriers for 5 to 7 years."
+      }
+    },
+    {
+      "id": "allstate",
+      "name": "Allstate",
+      "slug": "allstate",
+      "autoSurchargePct": {
+        "low": 0.32,
+        "typical": 0.49,
+        "high": 0.65
+      },
+      "homeSurchargePct": {
+        "low": 0.15,
+        "typical": 0.24,
+        "high": 0.35
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "paid_addon",
+        "summary": "Available as a paid add-on (Your Choice Auto) starting Day 1 in eligible states."
+      },
+      "clueStrictness": "very_strict",
+      "claimFreeDiscountLossPct": 0.09,
+      "underwritingNotes": {
+        "autoHighlight": "Allstate’s typical auto surcharge (~49%) is frequently amplified by losing their Safe Driving Bonus or Claim-Free discount, pushing effective 3-year costs significantly higher.",
+        "homeClueHighlight": "Allstate is rated very strict on homeowners CLUE frequency. Even two modest claims (or one water claim plus a zero-dollar inquiry logged as a claim) can trigger underwriting review or non-renewal.",
+        "forgivenessCaveat": "Allstate’s Accident Forgiveness is a paid endorsement (Your Choice Auto Gold/Platinum) that must be active before the incident occurs. It is not available in California.",
+        "switchingAdvice": "If you have Allstate’s Deductible Rewards, remember that filing a claim resets your claim-free tenure even if the surcharge itself is forgiven."
+      }
+    },
+    {
+      "id": "usaa",
+      "name": "USAA",
+      "slug": "usaa",
+      "autoSurchargePct": {
+        "low": 0.35,
+        "typical": 0.57,
+        "high": 0.72
+      },
+      "homeSurchargePct": {
+        "low": 0.1,
+        "typical": 0.18,
+        "high": 0.26
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "both",
+        "summary": "Free after 5 years accident-free with USAA, or available for purchase in most states."
+      },
+      "clueStrictness": "moderate",
+      "claimFreeDiscountLossPct": 0.07,
+      "underwritingNotes": {
+        "autoHighlight": "Because USAA starts from a lower preferred base premium for military families, a single at-fault accident often produces a sharper percentage jump (~57% typical) when moving off preferred tiers.",
+        "homeClueHighlight": "USAA is generally more moderate than pure-commercial carriers on single homeowners claims, but 2+ non-weather water claims in 5 years still raise serious renewal and surcharge flags.",
+        "forgivenessCaveat": "USAA grants free Accident Forgiveness after 5 consecutive accident-free years with USAA (excluding states like CA and MA where statutory rules restrict it).",
+        "switchingAdvice": "USAA members often stay loyal for decades; if you already earned 5-year Accident Forgiveness, confirm with your policy declarations before deciding to pay cash on a mid-sized repair."
+      }
+    },
+    {
+      "id": "farmers",
+      "name": "Farmers",
+      "slug": "farmers",
+      "autoSurchargePct": {
+        "low": 0.42,
+        "typical": 0.66,
+        "high": 0.85
+      },
+      "homeSurchargePct": {
+        "low": 0.15,
+        "typical": 0.25,
+        "high": 0.38
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "earned",
+        "summary": "Forgives 1 at-fault accident for every 3 years without an incident (state restrictions apply)."
+      },
+      "clueStrictness": "very_strict",
+      "claimFreeDiscountLossPct": 0.09,
+      "underwritingNotes": {
+        "autoHighlight": "Farmers carries one of the steeper post-accident auto surcharge profiles (~66% typical, up to 85% in high-cost metros), making small collision claims especially expensive to file.",
+        "homeClueHighlight": "Farmers enforces very strict homeowners CLUE underwriting, especially in wildfire, hail, and coastal states. A second claim within 5 years frequently results in non-renewal.",
+        "forgivenessCaveat": "Farmers forgives one at-fault accident for every 3 clean years on eligible policies, but statutory bans apply in California and certain regulated states.",
+        "switchingAdvice": "Before calling a Farmers agent to \"ask about coverage\" on a borderline home repair, get an independent contractor estimate first so you do not trigger a zero-dollar CLUE inquiry."
+      }
+    },
+    {
+      "id": "travelers",
+      "name": "Travelers",
+      "slug": "travelers",
+      "autoSurchargePct": {
+        "low": 0.5,
+        "typical": 0.85,
+        "high": 1
+      },
+      "homeSurchargePct": {
+        "low": 0.12,
+        "typical": 0.2,
+        "high": 0.32
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "paid_addon",
+        "summary": "Offered via Responsible Driver Plan add-on (1 accident + 1 minor violation every 36 months)."
+      },
+      "clueStrictness": "strict",
+      "claimFreeDiscountLossPct": 0.08,
+      "underwritingNotes": {
+        "autoHighlight": "Travelers is widely documented for steep at-fault auto surcharges (50%–100%, averaging ~85% in industry surveys), meaning the break-even repair threshold to pay out of pocket is much higher than average.",
+        "homeClueHighlight": "Travelers homeowners policies apply a 5-year CLUE loss-history lookback; non-weather water and theft claims carry materially higher surcharge and non-renewal weight than single weather events.",
+        "forgivenessCaveat": "Accident Forgiveness is only available if you previously purchased the Responsible Driver Plan endorsement (1 at-fault accident + 1 minor violation forgiven per 36 months).",
+        "switchingAdvice": "If you do not have the Responsible Driver Plan and the crash is a single-car minor collision under $3,500–$4,500, paying out of pocket frequently saves thousands over 3 years."
+      }
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "slug": "nationwide",
+      "autoSurchargePct": {
+        "low": 0.32,
+        "typical": 0.5,
+        "high": 0.65
+      },
+      "homeSurchargePct": {
+        "low": 0.12,
+        "typical": 0.2,
+        "high": 0.3
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "paid_addon",
+        "summary": "Optional paid add-on; covers 1 at-fault accident per policy term (not per driver)."
+      },
+      "clueStrictness": "strict",
+      "claimFreeDiscountLossPct": 0.08,
+      "underwritingNotes": {
+        "autoHighlight": "Nationwide averages roughly a 50% auto surcharge after an at-fault collision, plus potential loss of Vanishing Deductible credits that took years to accumulate.",
+        "homeClueHighlight": "Nationwide applies strict 5-year CLUE loss review on homeowners renewals, particularly for interior water damage and repeated small claims.",
+        "forgivenessCaveat": "Nationwide’s Accident Forgiveness endorsement covers one at-fault accident per policy (shared across all household drivers), not one per driver.",
+        "switchingAdvice": "Factor in the reset of Nationwide’s Vanishing Deductible ($100/yr credit up to $500) when weighing a borderline auto repair."
+      }
+    },
+    {
+      "id": "liberty-mutual",
+      "name": "Liberty Mutual",
+      "slug": "liberty-mutual",
+      "autoSurchargePct": {
+        "low": 0.3,
+        "typical": 0.48,
+        "high": 0.65
+      },
+      "homeSurchargePct": {
+        "low": 0.14,
+        "typical": 0.22,
+        "high": 0.34
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "earned",
+        "summary": "Earned after 5 years accident-free & violation-free (varies by state; excluded in CA)."
+      },
+      "clueStrictness": "strict",
+      "claimFreeDiscountLossPct": 0.08,
+      "underwritingNotes": {
+        "autoHighlight": "Liberty Mutual’s typical ~48% auto surcharge tracks the national carrier median, with higher jumps for drivers who simultaneously lose multi-year violation-free discounts.",
+        "homeClueHighlight": "Liberty Mutual homeowners underwriting scrutinizes 5-year CLUE frequency closely; non-weather claims (plumbing, appliance leaks, liability) carry the steepest renewal surcharges.",
+        "forgivenessCaveat": "Accident Forgiveness requires 5 consecutive years both accident-free AND violation-free, and is excluded by state law in California.",
+        "switchingAdvice": "Because Liberty Mutual also underwrites Safeco policies, switching between the two rarely escapes internal loss-history visibility."
+      }
+    },
+    {
+      "id": "american-family",
+      "name": "American Family",
+      "slug": "american-family",
+      "autoSurchargePct": {
+        "low": 0.25,
+        "typical": 0.42,
+        "high": 0.58
+      },
+      "homeSurchargePct": {
+        "low": 0.12,
+        "typical": 0.2,
+        "high": 0.3
+      },
+      "typicalLookbackYears": 3,
+      "accidentForgiveness": {
+        "available": true,
+        "type": "earned",
+        "summary": "Earned through loyalty program or KnowYourDrive / Accident Forgiveness endorsement."
+      },
+      "clueStrictness": "moderate",
+      "claimFreeDiscountLossPct": 0.07,
+      "underwritingNotes": {
+        "autoHighlight": "American Family’s average auto surcharge (~42%) is among the more moderate of top-10 carriers, though a 3-year surcharge still easily exceeds $2,000+ on modern full-coverage premiums.",
+        "homeClueHighlight": "Operating heavily in Midwest hail-belt states, American Family frequently uses 1%–2% wind/hail deductibles on homeowners policies and monitors 5-year CLUE claim counts.",
+        "forgivenessCaveat": "Forgiveness eligibility depends on loyalty tenure or an active Accident Forgiveness endorsement prior to the loss date.",
+        "switchingAdvice": "Even with a lower typical surcharge band, verify whether your repair is under $2,000 before sacrificing claim-free discounts."
+      }
+    }
+  ],
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "slug": "alabama",
+      "avgAutoFullAnnualUsd": 2150,
+      "avgHomeAnnualUsd": 2680,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Ala. Code § 27-13-20 (ALDOI Rate Filings)",
+      "stateSpecificNote": "Alabama has no statutory dollar floor preventing auto surcharges on small at-fault claims, and coastal/storm-prone counties routinely attach 1%–5% wind/hail deductibles to homeowners policies. Always check your Coverage A percentage deductible before opening a roof claim."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "slug": "alaska",
+      "avgAutoFullAnnualUsd": 2290,
+      "avgHomeAnnualUsd": 1580,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "AS 21.39.030 (Alaska Div. of Insurance)",
+      "stateSpecificNote": "Alaska allows insurers to set individual surcharge thresholds in filed rating plans, typically applying a 3-year chargeable window. Higher winter repair and parts shipping costs mean body shop supplements frequently exceed initial visual estimates."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "slug": "arizona",
+      "avgAutoFullAnnualUsd": 2540,
+      "avgHomeAnnualUsd": 2150,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "A.R.S. § 20-264 (AZ DIFI Auto Glass & Rating)",
+      "stateSpecificNote": "Arizona requires insurers to offer optional zero-deductible safety glass coverage under A.R.S. § 20-264, making single windshield claims low-risk if you carry that endorsement. However, at-fault collision claims have no statutory surcharge floor and typically hike premiums for 3 years."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "slug": "arkansas",
+      "avgAutoFullAnnualUsd": 2380,
+      "avgHomeAnnualUsd": 2940,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Ark. Code Ann. § 23-67-208 (AID Rate Standards)",
+      "stateSpecificNote": "Arkansas homeowners policies in hail-exposed counties frequently carry 1%–2% wind/hail percentage deductibles and ACV roof depreciation schedules. On auto policies, insurers may surcharge even minor at-fault claims over a 3-year lookback."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "slug": "california",
+      "avgAutoFullAnnualUsd": 2980,
+      "avgHomeAnnualUsd": 2450,
+      "surchargeThresholdUsd": 1000,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": true,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "Cal. Code Regs. tit. 10, § 2632.13 (Prop 103)",
+      "stateSpecificNote": "Under California Proposition 103 (10 CCR § 2632.13), insurers cannot surcharge you for a not-at-fault crash or an at-fault property-damage-only crash of $1,000 or less — but paid Accident Forgiveness is banned by law. In homeowners insurance, wildfire non-renewal pressure makes avoiding small CLUE claims critical."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "slug": "colorado",
+      "avgAutoFullAnnualUsd": 2790,
+      "avgHomeAnnualUsd": 3320,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "C.R.S. § 10-4-628 (Colorado DOI)",
+      "stateSpecificNote": "Colorado’s Front Range hail belt has made 1%–2% wind/hail deductibles (based on Coverage A dwelling value) standard on homeowners policies, pushing many minor roof claims below break-even. Auto at-fault surcharges generally run 3 years with no statutory dollar floor."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "slug": "connecticut",
+      "avgAutoFullAnnualUsd": 2620,
+      "avgHomeAnnualUsd": 2280,
+      "surchargeThresholdUsd": 1000,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Conn. Gen. Stat. § 38a-686 (CT CID Rating)",
+      "stateSpecificNote": "Connecticut restricts certain accident forgiveness endorsements (several major carriers exclude CT from paid forgiveness) and applies a $1,000 threshold guideline on many filed auto surcharge plans. Coastal counties also enforce 2%–5% named-storm hurricane deductibles."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "slug": "delaware",
+      "avgAutoFullAnnualUsd": 2590,
+      "avgHomeAnnualUsd": 1620,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "18 Del. C. § 3904 (Delaware DOI)",
+      "stateSpecificNote": "Delaware auto policies carry high baseline full-coverage premiums, meaning a 45%–55% surcharge over 3 years can easily surpass $3,500. Coastal Sussex County homes frequently include separate named-storm percentage deductibles."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "slug": "florida",
+      "avgAutoFullAnnualUsd": 3480,
+      "avgHomeAnnualUsd": 4650,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Fla. Stat. § 626.9541(1)(o)3.a, § 627.7288 & § 627.701 (FL OIR)",
+      "stateSpecificNote": "Florida mandates $0 deductible windshield replacement (Fla. Stat. § 627.7288) and prohibits auto surcharges solely for not-at-fault accidents (§ 626.9541(1)(o)3.a), but carries some of the nation’s highest auto and homeowners premiums. For home policies, 2%–5% hurricane deductibles and aggressive CLUE non-renewal rules make small claims extremely dangerous."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "slug": "georgia",
+      "avgAutoFullAnnualUsd": 2740,
+      "avgHomeAnnualUsd": 2490,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "O.C.G.A. § 33-9-40 (Georgia OCI)",
+      "stateSpecificNote": "Georgia explicitly recognizes diminished value claims on auto policies, but at-fault collision surcharges have no statutory dollar floor and heavily impact Atlanta-metro rates over 3 years. Wind/hail percentage deductibles are increasingly common across Georgia home policies."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "slug": "hawaii",
+      "avgAutoFullAnnualUsd": 1740,
+      "avgHomeAnnualUsd": 1690,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "HRS § 431:10C-207 (Hawaii Insurance Div.)",
+      "stateSpecificNote": "Hawaii prohibits credit-based insurance scoring for auto rates, keeping base premiums lower than the mainland, but at-fault accident surcharges still apply for 3 years. Hurricane coverage is typically written under a separate policy with a 2%–5% deductible."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "slug": "idaho",
+      "avgAutoFullAnnualUsd": 1720,
+      "avgHomeAnnualUsd": 1640,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "Idaho Code § 41-1405 (Idaho DOI)",
+      "stateSpecificNote": "Idaho’s lower base auto premiums yield a smaller dollar break-even threshold than coastal states, though a 50% surcharge over 3 years still adds ~$2,500+. Wildfire exposure in foothill counties has tightened homeowners CLUE non-renewal standards."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "slug": "illinois",
+      "avgAutoFullAnnualUsd": 2340,
+      "avgHomeAnnualUsd": 2310,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "215 ILCS 5/143.19 (Illinois DOI)",
+      "stateSpecificNote": "Illinois operates a file-and-use rating system with no statutory surcharge dollar floor for at-fault collisions. In suburban and central Illinois, 1%–2% hail deductibles and water-backup sublimits frequently reduce net homeowners claim payouts."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "slug": "indiana",
+      "avgAutoFullAnnualUsd": 1960,
+      "avgHomeAnnualUsd": 2040,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Ind. Code § 27-1-22-3 (Indiana DOI)",
+      "stateSpecificNote": "Indiana insurers typically surcharge at-fault accidents for 3 years and remove claim-free discounts on renewal. Hail and windstorm claims across central Indiana increasingly carry 1%–2% percentage deductibles."
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "slug": "iowa",
+      "avgAutoFullAnnualUsd": 1840,
+      "avgHomeAnnualUsd": 2290,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Iowa Code § 515F.4 (Iowa Insurance Div.)",
+      "stateSpecificNote": "Severe derecho and hail losses have pushed Iowa homeowners policies toward 1%–2% wind/hail deductibles and ACV roof clauses. Auto surcharges follow a standard 3-year lookback with no statutory dollar floor."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "slug": "kansas",
+      "avgAutoFullAnnualUsd": 2240,
+      "avgHomeAnnualUsd": 3480,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "K.S.A. § 40-953 (Kansas Insurance Dept.)",
+      "stateSpecificNote": "Kansas sits at the center of the U.S. hail corridor, where 2%–5% wind/hail roof deductibles and elevated homeowners premiums mean small property claims rarely clear break-even. Two claims in 5 years carry high CLUE non-renewal risk."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "slug": "kentucky",
+      "avgAutoFullAnnualUsd": 2490,
+      "avgHomeAnnualUsd": 2640,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "KRS § 304.20-060 (KY Glass & Auto Rating)",
+      "stateSpecificNote": "Kentucky mandates zero-deductible windshield replacement on comprehensive policies (KRS § 304.20-060), making single glass claims safe to file. For at-fault collisions, high baseline auto premiums push 3-year surcharge costs well above $3,000."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "slug": "louisiana",
+      "avgAutoFullAnnualUsd": 3560,
+      "avgHomeAnnualUsd": 4280,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "La. R.S. § 22:1284 (Louisiana DOI)",
+      "stateSpecificNote": "Louisiana has some of the highest auto and homeowners premiums in America; a single 50% auto surcharge can exceed $5,000 over 3 years. Homeowners policies routinely carry 2%–5% named-storm deductibles and strict CLUE renewal scrutiny."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "slug": "maine",
+      "avgAutoFullAnnualUsd": 1620,
+      "avgHomeAnnualUsd": 1590,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "24-A M.R.S. § 2916-A (Maine Bureau of Ins.)",
+      "stateSpecificNote": "Maine enjoys relatively low base auto and home premiums, which lowers your dollar break-even line compared to high-rate states. Still, losing a multi-year claim-free discount over a minor $1,200 bumper scrape usually costs more than paying cash."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "slug": "maryland",
+      "avgAutoFullAnnualUsd": 2680,
+      "avgHomeAnnualUsd": 1940,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Md. Code, Ins. § 27-614 (Maryland MIA)",
+      "stateSpecificNote": "Maryland requires insurers to send written 45-day advance notice before applying an auto surcharge, and policyholders may protest unfair surcharges to the MIA. Standard chargeable lookback is 3 years."
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "slug": "massachusetts",
+      "avgAutoFullAnnualUsd": 2420,
+      "avgHomeAnnualUsd": 2180,
+      "surchargeThresholdUsd": 1000,
+      "lookbackYears": 6,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": true,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "211 CMR 134.00 (MA Safe Driver Insurance Plan)",
+      "stateSpecificNote": "Massachusetts enforces a 6-year SDIP experience period (double the national 3-year norm) for at-fault accidents exceeding $1,000 in paid damage, and paid Accident Forgiveness is restricted. Always model the 6-year SDIP window (surcharge points apply for 5 years, and year 6 blocks the Step 99 \"6-year clean\" discount) before filing a minor collision claim in MA."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "slug": "michigan",
+      "avgAutoFullAnnualUsd": 3180,
+      "avgHomeAnnualUsd": 2190,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "MCL § 500.2111 (Michigan DIFS)",
+      "stateSpecificNote": "Michigan’s no-fault PIP system and elevated full-coverage auto premiums mean an at-fault collision surcharge over 3 years can easily top $4,000–$5,000. Remember Michigan’s $3,000 mini-tort cap applies to third-party vehicle damage not covered by insurance."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "slug": "minnesota",
+      "avgAutoFullAnnualUsd": 2340,
+      "avgHomeAnnualUsd": 2760,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Minn. Stat. § 65B.134 (MN Commerce Dept.)",
+      "stateSpecificNote": "Minnesota requires insurers to offer optional $0 deductible auto glass coverage, while hail losses have pushed Twin Cities homeowners policies toward 1%–2% wind/hail deductibles and tougher 5-year CLUE underwriting."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "slug": "mississippi",
+      "avgAutoFullAnnualUsd": 2290,
+      "avgHomeAnnualUsd": 2920,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Miss. Code Ann. § 83-2-3 (Mississippi MID)",
+      "stateSpecificNote": "Mississippi homeowners policies frequently pair 2%–5% wind/hail or named-storm deductibles with strict 2-claim CLUE non-renewal thresholds. On auto policies, at-fault surcharges typically persist for 3 years."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "slug": "missouri",
+      "avgAutoFullAnnualUsd": 2390,
+      "avgHomeAnnualUsd": 2840,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "RSMo § 379.318 (Missouri DCI)",
+      "stateSpecificNote": "Missouri is a major Midwest hail state where 1%–2% roof deductibles and ACV depreciation endorsements cut deeply into claim payouts. Auto at-fault surcharges have no statutory dollar floor and usually last 3 years."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "slug": "montana",
+      "avgAutoFullAnnualUsd": 2120,
+      "avgHomeAnnualUsd": 2560,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "MCA § 33-16-201 (Montana CSI)",
+      "stateSpecificNote": "Montana drivers face high deer/wildlife strike rates (covered under Comprehensive, not At-Fault Collision), while homeowners face rising hail deductibles and wildfire-driven CLUE non-renewal scrutiny."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "slug": "nebraska",
+      "avgAutoFullAnnualUsd": 2180,
+      "avgHomeAnnualUsd": 3640,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Neb. Rev. Stat. § 44-7506 (Nebraska DOI)",
+      "stateSpecificNote": "Nebraska has one of the highest average homeowners premiums in the Midwest due to hail; 2% wind/hail deductibles are widespread, making minor roof or siding claims poor financial bets."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "slug": "nevada",
+      "avgAutoFullAnnualUsd": 3140,
+      "avgHomeAnnualUsd": 1620,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "NRS § 687B.385 (Nevada DOI)",
+      "stateSpecificNote": "Nevada’s high Las Vegas and Reno auto premiums mean a single at-fault collision surcharge can easily cost $4,000+ over 3 years. Under NRS § 687B.385, insurers cannot raise rates solely for a not-at-fault accident where the driver was 0% at fault, though discount tier changes still occur."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "slug": "new-hampshire",
+      "avgAutoFullAnnualUsd": 1680,
+      "avgHomeAnnualUsd": 1540,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "RSA § 417-A:3 (New Hampshire Ins. Dept.)",
+      "stateSpecificNote": "New Hampshire has low average auto premiums, keeping the break-even repair line closer to $2,000–$2,600 for single-car minor collisions. Standard chargeable surcharge lookback is 3 years."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "slug": "new-jersey",
+      "avgAutoFullAnnualUsd": 2860,
+      "avgHomeAnnualUsd": 1890,
+      "surchargeThresholdUsd": 1000,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "N.J.S.A. § 17:29A-35 & N.J.A.C. 11:3-34.3 (NJ DOBI Eligibility Points)",
+      "stateSpecificNote": "New Jersey assigns 5 automobile insurance eligibility points for an at-fault accident with $1,000+ in total insurer payment (N.J.A.C. 11:3-34.3 / 11:3-34.5), which heavily impacts renewal tiers for 3 years. Coastal NJ homes also carry 2%–5% hurricane deductibles."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "slug": "new-mexico",
+      "avgAutoFullAnnualUsd": 2140,
+      "avgHomeAnnualUsd": 2240,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "NMSA § 59A-17-6 (New Mexico OSI)",
+      "stateSpecificNote": "New Mexico auto policies carry a standard 3-year chargeable accident window with no statutory dollar floor. Homeowners in hail and wildfire-exposed areas should guard their 5-year CLUE record closely."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "slug": "new-york",
+      "avgAutoFullAnnualUsd": 3320,
+      "avgHomeAnnualUsd": 2140,
+      "surchargeThresholdUsd": 2000,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "11 NYCRR § 169.1 (NY DFS Merit Rating)",
+      "stateSpecificNote": "Under New York’s 11 NYCRR § 169.1, insurers cannot impose a merit-rating surcharge for a property-damage-only accident where total damage to any one person’s property is $2,000 or less — though losing a claim-free discount can still raise renewal costs. Above $2,000, NY’s high base premiums create steep 3-year surcharges."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "avgAutoFullAnnualUsd": 1920,
+      "avgHomeAnnualUsd": 2480,
+      "surchargeThresholdUsd": 2300,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "N.C. Gen. Stat. § 58-36-75 (NC SDIP)",
+      "stateSpecificNote": "North Carolina’s Safe Driver Incentive Plan (SDIP) waives points for a first at-fault property-damage-only crash of $2,300 or less if you have a clean 3-year record; $2,301–$3,849 adds intermediate points and $3,850+ triggers major surcharges. Coastal NC homeowners face separate 1%–5% named-storm deductibles."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "slug": "north-dakota",
+      "avgAutoFullAnnualUsd": 1890,
+      "avgHomeAnnualUsd": 2680,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "N.D.C.C. § 26.1-25-03 (ND Insurance Dept.)",
+      "stateSpecificNote": "North Dakota auto rates are moderate, but severe Plains hailstorms have made 1%–2% wind/hail homeowners deductibles common. Check your roof deductible and ACV depreciation clause before opening a storm claim."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "slug": "ohio",
+      "avgAutoFullAnnualUsd": 1860,
+      "avgHomeAnnualUsd": 1790,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Ohio Rev. Code § 3937.02 (Ohio DOI)",
+      "stateSpecificNote": "Ohio’s competitive base premiums keep the auto break-even line lower than coastal states, yet a 45%–55% surcharge over 3 years still exceeds $2,500. Hail and wind deductibles on Ohio roofs have increasingly shifted from $1,000 flat to 1% of dwelling value."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "slug": "oklahoma",
+      "avgAutoFullAnnualUsd": 2480,
+      "avgHomeAnnualUsd": 4490,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": true,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "36 O.S. § 941 (Oklahoma Insurance Dept.)",
+      "stateSpecificNote": "Oklahoma statute 36 O.S. § 941 prohibits insurers from raising auto rates for a not-at-fault accident. On homeowners policies, Oklahoma has among the highest premiums in the country with widespread 2%–5% wind/hail deductibles and high CLUE non-renewal sensitivity."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "slug": "oregon",
+      "avgAutoFullAnnualUsd": 2240,
+      "avgHomeAnnualUsd": 1680,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "ORS § 742.562 (Oregon DFR)",
+      "stateSpecificNote": "Oregon auto policies follow a standard 3-year at-fault surcharge window with no statutory dollar floor. Homeowners in wildfire-interface ZIP codes face heightened CLUE non-renewal scrutiny if multiple claims are filed within 5 years."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "avgAutoFullAnnualUsd": 2360,
+      "avgHomeAnnualUsd": 1780,
+      "surchargeThresholdUsd": 2350,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "75 Pa.C.S. § 1799.3 & 40 P.S. § 991.2003 (PA Insurance Dept.)",
+      "stateSpecificNote": "Pennsylvania’s Act 68 (75 Pa.C.S. § 1799.3) caps surcharge triggers using a CPI-indexed aggregate property damage cap ($2,350 effective July 1, 2026 under PID Bulletin 2026-01), though tier re-rating and discount loss can still occur. Deer strikes are Comprehensive and rarely trigger at-fault surcharges."
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "slug": "rhode-island",
+      "avgAutoFullAnnualUsd": 2640,
+      "avgHomeAnnualUsd": 2290,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "R.I. Gen. Laws § 27-9-4 (RI DBR)",
+      "stateSpecificNote": "Rhode Island’s elevated auto premiums mean a single at-fault collision surcharge commonly adds $3,500+ over 3 years. Coastal homeowners policies frequently include 2%–5% hurricane deductibles."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "slug": "south-carolina",
+      "avgAutoFullAnnualUsd": 2380,
+      "avgHomeAnnualUsd": 2560,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "S.C. Code § 38-77-280 (SC DOI Glass & Auto)",
+      "stateSpecificNote": "South Carolina mandates zero-deductible safety glass replacement on comprehensive policies (S.C. Code § 38-77-280). On homeowners policies, coastal wind/hail deductibles (2%–5%) and strict CLUE renewal rules make avoiding small property claims essential."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "slug": "south-dakota",
+      "avgAutoFullAnnualUsd": 2040,
+      "avgHomeAnnualUsd": 2980,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "SDCL § 58-24-5 (SD Div. of Insurance)",
+      "stateSpecificNote": "South Dakota homeowners face elevated hail premiums and common 1%–2% wind/hail deductibles. Auto at-fault surcharges generally run for 3 years with no statutory dollar floor."
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "avgAutoFullAnnualUsd": 2120,
+      "avgHomeAnnualUsd": 2490,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Tenn. Code Ann. § 56-5-103 (TN TDCI)",
+      "stateSpecificNote": "Tennessee has no statutory dollar floor blocking auto surcharges on small at-fault claims, and tornado/hail losses in Middle and West Tennessee have made 1%–2% wind/hail home deductibles widespread."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "slug": "texas",
+      "avgAutoFullAnnualUsd": 2760,
+      "avgHomeAnnualUsd": 3980,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Tex. Ins. Code § 551.107 & TDI Rules",
+      "stateSpecificNote": "Texas homeowners policies almost universally attach 1%–5% Wind/Hail percentage deductibles based on Dwelling Coverage (Coverage A), and filing 2 claims within 5 years triggers severe CLUE non-renewal risk. Auto at-fault surcharges have no statutory floor and typically add $3,500+ over 3 years."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "slug": "utah",
+      "avgAutoFullAnnualUsd": 2180,
+      "avgHomeAnnualUsd": 1640,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "Utah Code § 31A-19a-201 (Utah Insurance Dept.)",
+      "stateSpecificNote": "Utah auto insurers apply a standard 3-year chargeable window for at-fault collisions with no statutory dollar floor. Homeowners base premiums remain moderate, making it valuable to protect your clean 5-year CLUE history."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "slug": "vermont",
+      "avgAutoFullAnnualUsd": 1640,
+      "avgHomeAnnualUsd": 1580,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "8 V.S.A. § 4685 (Vermont DFR)",
+      "stateSpecificNote": "Vermont’s modest average auto premiums result in a lower break-even threshold than neighboring Northeast states, though an at-fault surcharge still typically outweighs a $1,200–$1,800 single-car bumper repair."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "slug": "virginia",
+      "avgAutoFullAnnualUsd": 2040,
+      "avgHomeAnnualUsd": 1840,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Va. Code § 38.2-1904 (VA SCC Bureau of Ins.)",
+      "stateSpecificNote": "Virginia follows pure contributory negligence on liability, so never settle a third-party crash privately in cash without protection. For single-car auto damage, 3-year surcharges typically make repairs under ~$2,400 better paid out of pocket."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "slug": "washington",
+      "avgAutoFullAnnualUsd": 2290,
+      "avgHomeAnnualUsd": 1790,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "RCW § 48.19.020 (Washington OIC)",
+      "stateSpecificNote": "Washington insurers typically surcharge at-fault collisions for 3 years and remove claim-free discounts on renewal. On homeowners policies, water damage claims remain the top trigger for CLUE surcharges and non-renewal."
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "slug": "west-virginia",
+      "avgAutoFullAnnualUsd": 2140,
+      "avgHomeAnnualUsd": 1860,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": false,
+      "statuteCitation": "W. Va. Code § 33-20-3 (WV OIC)",
+      "stateSpecificNote": "West Virginia has one of the highest deer-strike rates in the nation — direct animal strikes are Comprehensive claims and do not trigger full at-fault collision surcharges. Single-car fixed-object collisions still carry 3-year at-fault surcharges."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "slug": "wisconsin",
+      "avgAutoFullAnnualUsd": 1940,
+      "avgHomeAnnualUsd": 1820,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Wis. Stat. § 625.11 (Wisconsin OCI)",
+      "stateSpecificNote": "Wisconsin’s competitive auto rates keep 3-year surcharge totals around $2,500–$3,200 for typical full coverage. Hail-prone counties increasingly attach 1% wind/hail deductibles to homeowners policies."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "slug": "wyoming",
+      "avgAutoFullAnnualUsd": 1880,
+      "avgHomeAnnualUsd": 2140,
+      "surchargeThresholdUsd": null,
+      "lookbackYears": 3,
+      "notAtFaultRateHikeBanned": false,
+      "accidentForgivenessBanned": false,
+      "homeWindHailPctDeductibleCommon": true,
+      "statuteCitation": "Wyo. Stat. § 26-14-105 (Wyoming DOI)",
+      "stateSpecificNote": "Wyoming homeowners face frequent hailstorms and 1%–2% wind/hail deductibles, while auto drivers experience high wildlife Comprehensive claims. At-fault collision claims carry a standard 3-year lookback."
+    }
+  ]
+}
